@@ -1,136 +1,75 @@
-# Autostima - Loja de Moda Feminina
+# Autostima — e-commerce demonstrativo
 
-Um site de e-commerce simples e elegante focado em moda feminina, desenvolvido com HTML, CSS (Tailwind CSS) e JavaScript puro.
+Projeto de portfólio de uma loja fictícia de moda feminina, desenvolvido por Amanda Candido Franco Leal, desenvolvedora fullstack júnior. A Autostima não é uma loja real: não há checkout, pagamento, cadastro de clientes nem envio de produtos. O objetivo é demonstrar a construção de uma página inicial de e-commerce com HTML, CSS e JavaScript.
 
-**[Acesse o projeto ao vivo aqui!](https://amandacfleal.github.io/autostima-ecommerce/)**
-![Pré-visualização do Projeto](assets/images/preview1.png)
-![Pré-visualização do Projeto](assets/images/preview2.png)
-![Pré-visualização do Projeto](assets/images/preview3.png)
+**[Acesse o projeto ao vivo](https://amandacfleal.github.io/autostima-ecommerce/)**
 
----
+![Pré-visualização do projeto](assets/images/preview1.png)
 
-## 📋 Sumário
+## Visão geral
 
-- [Visão Geral](#-visão-geral)
-- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
-- [Arquitetura do Projeto](#-arquitetura-do-projeto)
-- [Estrutura do Projeto](#-estrutura-do-projeto)
-- [Como Rodar o Projeto](#-como-rodar-o-projeto)
-- [Funcionalidades](#-funcionalidades)
-- [Processo de Desenvolvimento](#-processo-de-desenvolvimento)
-- [Licença](#-licença)
-- [Autor](#-autor)
+Página única (landing page) com banner principal, categorias, lançamentos, ofertas, newsletter demonstrativa e rodapé. O escopo real é o front-end dessa página: os produtos e preços são exemplos fixos no HTML, sem banco de dados, sem API e sem integração com meios de pagamento.
 
----
+## Tecnologias utilizadas
 
-## 🔭 Visão Geral
+- **HTML5:** estrutura semântica da página.
+- **CSS3:** estilos personalizados em `css/style.css` e `css/componentes.css`.
+- **Tailwind CSS:** classes utilitárias para layout e responsividade em diferentes telas.
+- **JavaScript:** interações da página em `js/main.js`, como menu mobile, carrinho mínimo e controle da newsletter.
 
-O Autostima é um projeto de e-commerce de moda feminina desenvolvido com o objetivo de criar uma plataforma visualmente atraente e funcional. O foco principal é a usabilidade e a experiência do utilizador (UX), garantindo que a navegação seja intuitiva e agradável.
+## Estrutura do projeto
 
-Este repositório contém o código-fonte de uma página inicial (landing page) completa, que serve como base para um futuro e-commerce.
-
----
-
-## ✨ Tecnologias Utilizadas
-
-- **HTML5:** A base estrutural de toda a página.
-- **CSS3:** Utilizado para estilização personalizada.
-- **Tailwind CSS:** Framework de CSS para o desenvolvimento rápido e eficiente da interface.
-- **JavaScript (ES6+):** Adiciona funcionalidades interativas, como o menu responsivo e o controlo de carrinho de compras.
-
----
-
-## 🏗️ Arquitetura do Projeto
-
-A arquitetura do projeto segue um modelo de arquivo único para o HTML (`index.html`), com a separação de estilos e scripts em pastas dedicadas para melhor organização e manutenção do código.
-
-- **HTML:** O arquivo `index.html` é o ponto de entrada, organizando o conteúdo em secções claras (cabeçalho, secções principais, rodapé) com IDs para navegação suave.
-- **CSS:** Os estilos são divididos em `style.css` (para estilos globais e layout) e `componentes.css` (para estilos de componentes reutilizáveis, como botões e cartões).
-- **JavaScript:** Os scripts são separados em `main.js` (para funcionalidades gerais como o menu móvel e scroll suave) e `componentes.js` (para a lógica de renderização e interação de componentes específicos, como os cartões de produto).
-
-Esta abordagem modular facilita a leitura e a escalabilidade do projeto.
-
----
-
-## 📁 Estrutura do Projeto
-
+```text
 autostima-ecommerce/
 ├── assets/
-│   ├── images/
-│   │   └── preview.png
-│   └── icons/
-│       └── svg-icons.svg
+│   └── images/
 ├── css/
 │   ├── componentes.css
 │   └── style.css
 ├── js/
 │   ├── componentes.js
 │   └── main.js
-├── .gitignore
 ├── index.html
 └── README.md
----
+```
 
-## 🚀 Como Rodar o Projeto
+## Como rodar o projeto
 
-Para executar o projeto e vê-lo a funcionar, siga estas instruções simples:
+1. Clone o repositório:
 
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/amandacfleal/autostima-ecommerce.git](https://github.com/amandacfleal/autostima-ecommerce.git)
-    ```
+```bash
+git clone https://github.com/amandacfleal/autostima-ecommerce.git
+```
 
-2.  **Navegue para a pasta do projeto:**
-    ```bash
-    cd autostima-ecommerce
-    ```
+2. Entre na pasta do projeto:
 
-3.  **Abra o arquivo `index.html`:**
-    Simplesmente abra o arquivo `index.html` no seu navegador web preferido (Chrome, Firefox, etc.).
+```bash
+cd autostima-ecommerce
+```
 
-> **Dica:** Use a extensão **Live Server** do VS Code para abrir o projeto em um servidor local e ter a funcionalidade de "live reload" (atualização automática ao salvar o arquivo).
+3. Abra o arquivo `index.html` no navegador, ou use a extensão Live Server do VS Code para servir a página localmente com atualização automática.
 
----
+## Funcionalidades
 
-## ⚙️ Funcionalidades
+- **Seções da página:** banner principal, categorias em destaque, lançamentos (novidades), ofertas e newsletter.
+- **Menu mobile:** o botão de menu abre e fecha a navegação em telas pequenas.
+- **Carrinho mínimo:** clicar em "Comprar" soma o item ao contador do carrinho, mostra o aviso "Produto adicionado ao carrinho" e o ícone do carrinho exibe um resumo com quantidade e total. É uma demonstração no navegador, sem persistência nem finalização de compra.
+- **Newsletter demonstrativa:** o envio mostra uma mensagem de sucesso na própria página; nenhum e-mail é enviado ou armazenado.
+- **Navegação suave:** os links internos rolam até as seções correspondentes da página.
+- **Acessibilidade básica:** textos alternativos nas imagens, rótulos nos botões de compra e no campo de e-mail, foco visível e carregamento preguiçoso (`loading="lazy"`) nas imagens de produtos.
 
-- **Seções de Navegação:**
-  - **Hero Section:** Banner principal para destacar a nova coleção.
-  - **Categorias em Destaque:** Cards visuais para as categorias mais populares.
-  - **Lançamentos:** Cards de produtos para os itens mais recentes.
-  - **Ofertas:** Cards de produtos para itens com desconto.
+## Processo de desenvolvimento
 
-- **UI/UX:**
-  - **Design Responsivo:** A interface adapta-se perfeitamente a todos os dispositivos.
-  - **Micro-interações:** Efeitos de hover em botões, links e cards para uma experiência de usuário mais interativa.
-  - **Navegação Suave:** Scroll suave entre as seções da página.
+1. **Concepção:** definição do layout e da estrutura da página.
+2. **Estrutura (HTML):** marcação das seções da loja fictícia.
+3. **Estilização (CSS/Tailwind):** layout responsivo em rosa e branco.
+4. **Interatividade (JavaScript):** menu mobile, carrinho mínimo e newsletter.
+5. **Revisão:** correções de links, acessibilidade e textos.
 
-- **Rodapé Detalhado:**
-  - Contém links úteis, formas de pagamento aceites e links para redes sociais.
+## Autora
 
----
-
-## 🛠️ Processo de Desenvolvimento
-
-Este projeto foi concebido e desenvolvido com base nas seguintes etapas:
-
-1.  **Conceção e Wireframing:** Definição do layout e da estrutura da página.
-2.  **Estrutura (HTML):** Criação da marcação semântica com HTML5.
-3.  **Estilização (CSS/Tailwind):** Aplicação das classes do Tailwind para o layout inicial e posterior personalização com CSS.
-4.  **Interatividade (JavaScript):** Implementação da lógica para a navegação e interações de front-end.
-5.  **Refinamento:** Ajustes finos no design e otimização do código.
-
----
-
-## 📜 Licença
-
-Este projeto está sob a licença MIT. Para mais detalhes, consulte o arquivo `LICENSE` no repositório.
-
----
-
-## 👩‍💻 Autor
-
-Desenvolvido por **Amanda Candido Franco Leal**.
+Desenvolvido por **Amanda Candido Franco Leal** — Desenvolvedora Fullstack Júnior.
 
 - **GitHub:** [amandacfleal](https://github.com/amandacfleal)
-- **Email:** amandalealcontato@gmail.com
+- **LinkedIn:** [Amanda Leal](https://www.linkedin.com/in/amanda-leal-18788a209/)
+- **E-mail:** amandalealcontato@gmail.com
