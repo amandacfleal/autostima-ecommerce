@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!button) return;
     button.addEventListener('click', function () {
       const precos = (card.textContent.match(/R\$\s*[\d.]+,\d{2}/g) || []).map(function (p) { return parseFloat(p.replace('R$', '').trim().replace(/\./g, '').replace(',', '.')); });
-      const preco = precos.length ? precos[precos.length - 1] : 0;
+      const preco = precos.length ? Math.min.apply(null, precos) : 0;
       quantidade += 1;
       total += preco;
       if (cartCount) cartCount.textContent = String(quantidade);
